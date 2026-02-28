@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0e0e0e;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* PROGRESS BAR */
+.progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    width: 0%;
+    z-index: 999;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #1f1f1f, #000);
+    text-align: center;
+}
+
+.split-text {
+    font-size: 4rem;
+    letter-spacing: 6px;
+}
+
+.hero-sub {
+    margin-top: 20px;
+    opacity: 0.7;
+}
+
+/* CINEMATIC */
+.cinematic {
+    height: 300vh;
+    position: relative;
+}
+
+.sticky-wrapper {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.layer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.bg-layer {
+    background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat;
+    will-change: transform;
+}
+
+.mid-layer {
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(5px);
+}
+
+.content-layer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20%;
+    text-align: center;
+}
+
+.headline {
+    font-size: 3rem;
+    transform: translateY(100px);
+    opacity: 0;
+}
+
+.description {
+    margin-top: 20px;
+    opacity: 0;
+    transform: translateY(100px);
+}
+
+/* STATS */
+.stats {
+    min-height: 100vh;
+    background: #f4f4f4;
+    color: #111;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.stat h3 {
+    font-size: 3rem;
+}
+
+/* FOOTER */
+footer {
+    padding: 40px;
+    text-align: center;
+    background: #000;
+}
